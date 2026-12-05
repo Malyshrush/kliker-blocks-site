@@ -162,7 +162,7 @@
       "name": "KlikerBlocks-Portable-1.3.3-x86.zip"
     },
     "836899513": {
-      "count": 2,
+      "count": 4,
       "name": "KlikerBlocks-Setup-1.3.4-x64.exe"
     },
     "836903126": {
@@ -176,6 +176,22 @@
     "836912927": {
       "count": 2,
       "name": "KlikerBlocks-Portable-1.3.4-x86.zip"
+    },
+    "838301633": {
+      "count": 3,
+      "name": "KlikerBlocks-Setup-1.3.5-x64.exe"
+    },
+    "838304794": {
+      "count": 2,
+      "name": "KlikerBlocks-Setup-1.3.5-x86.exe"
+    },
+    "838307522": {
+      "count": 2,
+      "name": "KlikerBlocks-Portable-1.3.5-x64.zip"
+    },
+    "838311491": {
+      "count": 2,
+      "name": "KlikerBlocks-Portable-1.3.5-x86.zip"
     }
   }
 }
